@@ -40,30 +40,44 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic:`2`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of this survey is to identify the voters' expections on out party and leader, so that we know what do to next to keep current supports engaged and persuade undecided voters.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target population: all people that eligible to vote
+
+Sampling units: single eligible voter in Canada
+
+Sampling frame and overal strategy: 
+    we can use stratified sampling method, the stratification is based on geography, the set of strata could be: Quebec, Ontario, Alberta ...
+    Then we do simple random search within each strata, the stratum sample size is based on its population share, for example, ontario has the most population among other provinces, we will sample more in Ontario
+    The sample frame could be telephone sampling frame, inside each stratum, we do simple random selection using random digit dialing. 
+        First, generate random phone numbers within that strata
+        Second, call the numbers, and make sure they are elidible to vote
+
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. Which ONE aspect should the next government prioritize most? 
+    Cost of living
+    Health care
+    housing
+    Jobs
+    Climate and environment
+    Immigration
+    Taxes
+    Public safety
+2. Do you think Canada is developing in the right direction under your expections?
+    yes/no/not sure
+3. if the election is held today, which party you are most likely to vote?
+4. What is the main reason you might not vote for our party?
+5. What is the main reason you might vote for pur party?
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +85,38 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+Sample type: Stratified and two stage sample
+Sample size: 50,000 units 
+Target population: All people aged over 15 living in private households in 10 provinces of Canada
+Sampling frame: Frame that combines landline and cellular telephone numbers from Census and various administrative sources with Statistics Canada's Dwelling frame.
+Sampling units:
+    first stage: group of telephone numbers
+    second stage: individuals
+Survey modes: 
+    Mixed mode: Electronic questionnaire & computer-assisted telephone interviewing
+Timeline: 
+    reference period: past 12 months preceding interview date
+    Collection period: every 5 years from September to December
+Response rate: 41.9% overall
+Weights:
+    main person-level weight:WGHT_PER
+Data Processing: 
+    processing used the SSPE set of generalized processing steps and utilities
+    data cl;eaning during collection
+
+Clean, Imputation:
+    Imputation method: primarily donor imputation using a scoring function to select the nearest donor. random selection if ties, mean imputation used when donor imputation can not be used.
+Source of Errors:
+    Sampling error: estimation; boostrap weights support estimation of sampling variability
+    Non-sampling error: imperfect coverage, non-response, response error, processing error
+Limitation, Known bias:
+    coverage limitation
+    non-response risk: response rate 41.9%
+    population exclusions: 10 provinces only in this survey 
+Documentations:
+    https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getMainChange&Id=143876&utm_source=chatgpt.com
+    https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
+    
 ```
 
 ## Rubric
